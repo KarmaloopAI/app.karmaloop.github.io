@@ -4,7 +4,7 @@ AI Voice Agent Management Platform
 
 This repository contains the static build of the Kai Agent admin interface.
 
-**Live Site**: [https://app.karmaloop.ai](https://app.karmaloop.ai)
+**Live Site**: [https://app.tellkai.com](https://app.tellkai.com)
 
 ## Deployment
 
